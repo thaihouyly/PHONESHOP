@@ -1,0 +1,40 @@
+.cat-pill {
+  width: 100%;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  text-align: left;
+  font-family: "Inter", sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  --tw-text-opacity: 1;
+  color: rgb(87 83 78 / var(--tw-text-opacity, 1));
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}
+
+.cat-pill:hover {
+  --tw-text-opacity: 1;
+  color: rgb(168 107 23 / var(--tw-text-opacity, 1));
+}
+
+.cat-pill:is(.dark *) {
+  --tw-text-opacity: 1;
+  color: rgb(168 162 158 / var(--tw-text-opacity, 1));
+}
+
+.cat-pill:hover:is(.dark *) {
+  --tw-text-opacity: 1;
+  color: rgb(217 160 60 / var(--tw-text-opacity, 1));
+}
+
+.cat-pill.active {
+  font-weight: 600;
+  --tw-text-opacity: 1;
+  color: rgb(168 107 23 / var(--tw-text-opacity, 1));
+}
+
+.cat-pill.active:is(.dark *) {
+  --tw-text-opacity: 1;
+  color: rgb(217 160 60 / var(--tw-text-opacity, 1));
+}

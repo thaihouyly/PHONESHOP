@@ -1,0 +1,36 @@
+.tab-btn {
+  white-space: nowrap;
+  border-bottom-width: 2px;
+  border-color: transparent;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  font-family: "Syne", sans-serif;
+  font-size: 0.75rem;
+  line-height: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  --tw-text-opacity: 1;
+  color: rgb(120 113 108 / var(--tw-text-opacity, 1));
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}
+
+.tab-btn:hover {
+  --tw-text-opacity: 1;
+  color: rgb(168 107 23 / var(--tw-text-opacity, 1));
+}
+
+.tab-btn.active {
+  --tw-border-opacity: 1;
+  border-color: rgb(196 134 31 / var(--tw-border-opacity, 1));
+  --tw-text-opacity: 1;
+  color: rgb(168 107 23 / var(--tw-text-opacity, 1));
+}
+
+.tab-btn.active:is(.dark *) {
+  --tw-text-opacity: 1;
+  color: rgb(217 160 60 / var(--tw-text-opacity, 1));
+}

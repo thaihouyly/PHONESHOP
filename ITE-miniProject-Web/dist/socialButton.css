@@ -1,0 +1,60 @@
+.social-btn {
+  display: flex;
+  height: 2.25rem;
+  width: 2.25rem;
+  align-items: center;
+  justify-content: center;
+  border-width: 1px;
+  --tw-border-opacity: 1;
+  border-color: rgb(231 229 228 / var(--tw-border-opacity, 1));
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  --tw-text-opacity: 1;
+  color: rgb(120 113 108 / var(--tw-text-opacity, 1));
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200ms;
+}
+
+.social-btn:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(217 160 60 / var(--tw-border-opacity, 1));
+  --tw-text-opacity: 1;
+  color: rgb(168 107 23 / var(--tw-text-opacity, 1));
+}
+
+.social-btn:is(.dark *) {
+  --tw-border-opacity: 1;
+  border-color: rgb(60 55 53 / var(--tw-border-opacity, 1));
+}
+
+/* ── Page Header Banner ───────────────────────────────── */
+
+.page-banner {
+  position: relative;
+  display: flex;
+  height: 12rem;
+  align-items: center;
+  overflow: hidden;
+  --tw-bg-opacity: 1;
+  background-color: rgb(12 10 9 / var(--tw-bg-opacity, 1));
+}
+
+.page-banner-bg {
+  position: absolute;
+  inset: 0px;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.25;
+}
+
+.page-banner-content {
+  position: relative;
+  z-index: 10;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 80rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}

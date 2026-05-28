@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wishlist — LUXE Fashion</title>
+  <meta name="description" content="Your saved wishlist items at LUXE Fashion." />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="../../dist/output.css" />
+</head>
+<body class="bg-stone-50 text-stone-900 dark:bg-dark-900 dark:text-stone-100 font-body antialiased">
+
+  <!-- ══ NAVBAR ════════════════════════════════════════ -->
+  <div id="navbar"></div>
+  <script>
+    fetch('/home/navbar.html')
+      .then(res => res.text())
+      .then(html => document.getElementById('navbar').innerHTML = html);
+  </script>
+
+  <main class="max-w-7xl mx-auto px-4 md:px-6 py-10 md:py-16 min-h-[60vh]">
+
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" class="text-xs font-body text-stone-500 mb-8 flex items-center gap-2">
+      <a href="index.html" class="hover:text-luxe-600 transition-colors">Home</a>
+      <span>›</span>
+      <span class="text-stone-700 dark:text-stone-300">Wishlist</span>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="flex items-center justify-between mb-10 flex-wrap gap-4">
+      <div>
+        <span class="section-label">Saved Items</span>
+        <h1 class="font-display text-4xl font-light">My Wishlist</h1>
+      </div>
+      <div class="flex gap-3">
+        <button onclick="addAllToCart()" id="add-all-btn"
+          class="hidden px-5 py-2.5 bg-luxe-500 hover:bg-luxe-600 text-white text-xs font-sans tracking-widest uppercase transition-colors">
+          <i class="fa-solid fa-bag-shopping mr-2"></i>Add All to Cart
+        </button>
+        <button onclick="clearWishlist()" id="clear-btn"
+          class="hidden px-5 py-2.5 border border-stone-300 dark:border-dark-600 text-stone-600 dark:text-stone-400 text-xs font-sans tracking-widest uppercase hover:border-stone-400 transition-colors">
+          Clear All
+        </button>
+      </div>
+    </div>
+
+    <!-- Count -->
+    <p id="wish-count" class="text-sm font-body text-stone-500 mb-8"></p>
+
+    <!-- Grid -->
+    <div id="wish-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6"></div>
+
+    <!-- Empty State -->
+    <div id="wish-empty" class="hidden text-center py-24">
+      <div class="w-20 h-20 rounded-full bg-stone-100 dark:bg-dark-700 flex items-center justify-center mx-auto mb-6">
+        <i class="fa-regular fa-heart text-3xl text-stone-400"></i>
+      </div>
+      <h2 class="font-display text-2xl font-light mb-3">Your wishlist is empty</h2>
+      <p class="text-stone-500 font-body mb-8 max-w-sm mx-auto">Save items you love by clicking the heart icon on any product.</p>
+      <a href="collection.html" class="btn-primary inline-block">Browse Collection</a>
+    </div>
+
+  </main>
+
+  <!-- ══ FOOTER ═════════════════════════════════════════ -->
+  <div id="footer"></div>
+  <script>
+    fetch('/home/footer.html')
+      .then(res => res.text())
+      .then(html => document.getElementById('footer').innerHTML = html);
+      </script>
+  <!-- Toast -->
+  <div id="toast" class="toast">
+    <i class="fa-solid fa-circle-check text-luxe-400"></i>
+    <span id="toast-msg">Done!</span>
+  </div>
+  <!-- Back to top -->
+  <button onclick="window.scrollTo({top:0,behavior:'smooth'})" id="btt" class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="../js/main.js"></script>
+  <script src="/wishlist/wishlist.js"></script>
+</body>
+</html>
